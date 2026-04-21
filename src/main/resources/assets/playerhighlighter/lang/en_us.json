@@ -1,0 +1,16 @@
+{
+  "playerhighlighter.title": "Player Highlighter",
+  "playerhighlighter.close": "Close",
+  "playerhighlighter.search": "Search player...",
+  "playerhighlighter.online": "Online Players",
+  "playerhighlighter.saved": "Saved",
+  "playerhighlighter.tag.enemy": "Enemy",
+  "playerhighlighter.tag.teammate": "Teammate",
+  "playerhighlighter.tag.neutral": "Neutral",
+  "playerhighlighter.tag.custom": "Custom",
+  "playerhighlighter.tag.none": "None",
+  "playerhighlighter.keybind.open": "Open Player Highlighter",
+  "playerhighlighter.opacity": "Glow Opacity",
+  "playerhighlighter.shownames": "Show Name Tags",
+  "playerhighlighter.showthrough": "Show Through Walls"
+}
